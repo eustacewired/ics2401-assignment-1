@@ -43,19 +43,19 @@ build/, results/     created when you run a script (git-ignored)
 
 ## Group members
 
-This was group work for 7 people. Each question has two owners, who write it and review each other's pull requests. The coordinator merges pull requests and looks after the repo and the final submission.
+This was group work for 7 people, split by question. Owners write their question's code and review each other's pull requests. Eustace also coordinates: merging pull requests, looking after the repo and handing in the final submission.
 
-| # | Name | Reg. No. | GitHub | Role |
+| # | Name | Reg. No. | GitHub | Question |
 |---|---|---|---|---|
-| 1 | Eustace | | [@eustacewired](https://github.com/eustacewired) | Coordinator: repo, reviews, final submission |
-| 2 | | | | Q1(i) word count |
-| 3 | | | | Q1(i) word count |
-| 4 | | | | Q1(ii) abc → ABC |
-| 5 | | | | Q1(ii) abc → ABC |
-| 6 | | | | Q2 verbs |
-| 7 | | | | Q2 verbs, plus docs and the report |
+| 1 | Eustace | | [@eustacewired](https://github.com/eustacewired) | Q1(i) word count, plus coordinator |
+| 2 | Shemiramoth Mugo | | [@Shemira01](https://github.com/Shemira01) | Q1(i) word count |
+| 3 | Cecil Kioko | | [@anotherrealm](https://github.com/anotherrealm) | Q1(ii) abc → ABC |
+| 4 | Samuel Kuria | | [@samkuria](https://github.com/samkuria) | Q1(ii) abc → ABC |
+| 5 | Kerry Nkiria | | [@kerrynkiria](https://github.com/kerrynkiria) | Q2 verbs |
+| 6 | Adrian | | [@ADRIAN-gif-dev](https://github.com/ADRIAN-gif-dev) | Q2 verbs |
+| 7 | Mercy Nzambi | | [@Mercy-Nzambi](https://github.com/Mercy-Nzambi) | Q2 verbs |
 
-Add your own row in your first pull request.
+Fill in your registration number (and full name, if it's missing) in your first pull request.
 
 ## Contributing
 

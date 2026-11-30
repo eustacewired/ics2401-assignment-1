@@ -96,4 +96,12 @@ git push
 
 ## Splitting the work (7 people)
 
-Each question has two owners (see the table in the README). Owners write their question's code and review each other's PRs. To avoid two people editing the same lines at once, **open or claim an issue before starting** and assign yourself.
+Each question has its own owners (see the table in the README):
+
+| Question | File | Owners | Branch prefix |
+|---|---|---|---|
+| Q1(i) | `src/words.l` | Eustace, Shemiramoth | `q1i/` |
+| Q1(ii) | `src/abc.l` | Cecil, Samuel | `q1ii/` |
+| Q2 | `src/verbs.l` | Kerry, Adrian, Mercy | `q2/` |
+
+Owners write their question's code and review each other's PRs. For docs or script changes, ask anyone to review. To avoid two people editing the same lines at once, **open or claim an issue before starting** and assign yourself.
