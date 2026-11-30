@@ -1,0 +1,24 @@
+# Runs on every pull request (and every push to main).
+# Each task is checked in its own job, so a broken Q2 doesn't hide whether
+# Q1 still works. All three must pass before a PR can be merged.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    name: check (${{ matrix.task }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false            # run all three even if one fails
+      matrix:
+        task: [words, abc, verbs]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install flex
+        run: sudo apt-get update -y && sudo apt-get install -y flex
+      - name: Build and compare with expected output
+        run: ./scripts/check.sh ${{ matrix.task }}

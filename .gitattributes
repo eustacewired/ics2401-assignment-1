@@ -1,0 +1,7 @@
+# Always store and check out text files with Linux (LF) line endings.
+# Without this, members editing on Windows would save CRLF endings and the
+# scripts would fail with "$'\r': command not found".
+* text=auto eol=lf
+*.sh text eol=lf
+*.l  text eol=lf
+*.txt text eol=lf

@@ -1,0 +1,27 @@
+The: is not a verb
+robot: is not a verb
+is: is a verb
+being: is a verb
+tested: is not a verb
+island: is not a verb
+going: is not a verb
+been: is a verb
+gone: is not a verb
+She: is not a verb
+was: is a verb
+here: is not a verb
+and: is not a verb
+they: is not a verb
+were: is a verb
+there: is not a verb
+we: is not a verb
+will: is a verb
+go: is a verb
+you: is not a verb
+can: is a verb
+do: is a verb
+it: is not a verb
+he: is not a verb
+has: is a verb
+had: is a verb
+enough: is not a verb
