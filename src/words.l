@@ -29,8 +29,8 @@
  *           -> 6 words, 3+5+5+6+5+4 = 28 characters.
  */
 
-#include <stdio.h>     /* printf(), fopen(), perror() */
-#include <stdlib.h>    /* exit codes                  */
+#include <stdio.h>     /* printf(), fopen(),  perror() */
+#include <stdlib.h>    /* exit codes   */
 
 int words = 0;         /* running count of words seen so far              */
 int chars = 0;         /* running total of letters across all those words */
