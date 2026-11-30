@@ -77,4 +77,25 @@ int main(int argc, char *argv[])
             perror(argv[1]);
             return EXIT_FAILURE;
         }
+    }
 
+    /* yylex() runs the scanner over the WHOLE input, firing the rule
+     * actions above as it goes. It returns when the input ends.     */
+    yylex();
+
+    /* All counting is done - print the results. */
+    printf("Words: %d\n", words);
+    printf("Total size: %d characters\n", chars);
+
+    return EXIT_SUCCESS;
+}
+
+/*
+ * yywrap: called by the scanner when it reaches the end of the input.
+ * Returning 1 means "there is no more input, stop". (Defining it here
+ * means we don't need to link with the flex library using -lfl.)
+ */
+int yywrap(void)
+{
+    return 1;
+}
