@@ -83,11 +83,15 @@ int main(int argc, char *argv[])
         }
     }
 
+
+
     /* Scan the whole input; each word is classified by the rules above. */
     yylex();
 
     return EXIT_SUCCESS;
 }
+
+
 
 /*
  * yywrap: called at end of input. Returning 1 tells the scanner to stop.
