@@ -15,8 +15,7 @@
  *      %%
  *      user code          <- ordinary C: main(), helper functions, ...
  *
- *  flex turns this file into a C program (a "scanner"). The scanner reads
- *  its input and, at every position, finds the rule whose pattern matches
+ *  flex turns this file into a C program (a "scanner"). The scanner reads  *  its input and, at every position, finds the rule whose pattern matches
  *  the LONGEST piece of text. On a tie, the rule written FIRST wins.
  *
  *  DESIGN DECISIONS
@@ -29,7 +28,7 @@
  *           -> 6 words, 3+5+5+6+5+4 = 28 characters.
  */
 
-#include <stdio.h>     /* printf(), fopen(), perror() */
+#include <stdio.h>   
 #include <stdlib.h>    /* exit codes                  */
 
 int words = 0;         /* running count of words seen so far              */
